@@ -1,3 +1,5 @@
+# Social Plugin
+
 ## 1. Architecture/Technology stacks:
 
 The entire app would be built on Angularjs and BuildFire. Here in angularjs we will follow MVVM design pattern. BuildFire provide us multiple method by which we can fetch and update information on server. Methods included are 
